@@ -15,6 +15,7 @@ function ProviderLayout() {
   const {
     disableRegistration,
     datafastWebsiteId,
+    cookieDomain,
     googleAdsId,
     googleAdsTrialTracking,
     recaptchaSiteKey,

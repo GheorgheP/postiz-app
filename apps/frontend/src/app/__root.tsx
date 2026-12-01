@@ -102,7 +102,8 @@ const guard = async (location: ParsedLocation) => {
         2,
         isSecured
           ? `;secure;domain=${getCookieUrlFromDomain(
-              runtimeVariables().frontEndUrl
+              runtimeVariables().frontEndUrl,
+              runtimeVariables().cookieDomain
             )}`
           : ''
       );
