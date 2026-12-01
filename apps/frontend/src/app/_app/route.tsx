@@ -24,7 +24,7 @@ export const Route = createFileRoute('/_app')({
 });
 
 function AppLayout() {
-  const { disableRegistration, datafastWebsiteId, ...variables } =
+  const { disableRegistration, datafastWebsiteId, cookieDomain, ...variables } =
     runtimeVariables();
   const language = getCookie(cookieName) || fallbackLng;
   const Plausible = variables.billingEnabled ? PlausibleProvider : Fragment;

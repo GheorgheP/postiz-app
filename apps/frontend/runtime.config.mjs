@@ -44,6 +44,7 @@ export const runtimeConfig = (env = process.env) => ({
     !!env.RUNPOD_ENDPOINT_ID,
   // Not part of the variables context, used by the route guards and analytics
   disableRegistration: env.DISABLE_REGISTRATION === 'true',
+  cookieDomain: env.COOKIE_DOMAIN,
   datafastWebsiteId: env.DATAFAST_WEBSITE_ID,
 });
 

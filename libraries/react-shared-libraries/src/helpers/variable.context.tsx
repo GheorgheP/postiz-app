@@ -102,6 +102,7 @@ export type RuntimeVariables = Omit<
 > & {
   disableRegistration: boolean;
   datafastWebsiteId?: string;
+  cookieDomain?: string;
 };
 export const runtimeVariables = () => {
   // @ts-ignore

@@ -14,6 +14,7 @@ function ExtensionLayout() {
   const {
     disableRegistration,
     datafastWebsiteId,
+    cookieDomain,
     googleAdsId,
     googleAdsTrialTracking,
     recaptchaSiteKey,
